@@ -67,12 +67,6 @@ I enjoy learning by building and adapting tools from the ecosystem, including wo
 - automation and workflow tooling
 - developer-focused web tooling
 
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nabeel-workspace&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nabeel-workspace&layout=compact&theme=radical)
-
 ## Connect
 
 - GitHub: [@nabeel-workspace](https://github.com/nabeel-workspace)
